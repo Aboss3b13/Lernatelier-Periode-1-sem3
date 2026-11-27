@@ -1,5 +1,13 @@
 # Lernatelier-Periode-1-sem3 
 
+
+### 27.11.2026  
+- [ ] Find Praktikumstellen
+- [ ] work on Modul 321
+- [ ] run a stress test on my app to see if it can handle roughply 10000 documents.
+- [ ] run tests to see if it can correctly idetify invoices and extract numbers from them and corectly add them up in order to create a proper finance section to track money.
+      
+
 ### 20.11.2026  
 - [ ] Find Praktikumstellen
 - [ ] work on Modul 321
