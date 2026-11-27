@@ -6,7 +6,8 @@
 - [ ] work on Modul 321
 - [ ] run a stress test on my app to see if it can handle roughply 10000 documents.
 - [ ] run tests to see if it can correctly idetify invoices and extract numbers from them and corectly add them up in order to create a proper finance section to track money.
-      
+
+Today I worked on my Doc ID project. I ran a stress test of 10000 documents to see if the app still functions properly without crashing. the test ws succsessful. I improved the accuracy of the document and finance sorting, so it can activly track your finances based off of all the documents saved in the app. I looked for further Praktikumstellen, but sadly wass unsuccsesful.
 
 ### 20.11.2026  
 - [ ] Find Praktikumstellen
