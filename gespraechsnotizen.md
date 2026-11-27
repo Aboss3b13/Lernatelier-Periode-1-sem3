@@ -1,6 +1,8 @@
 # Lernatelier-Gespräche mit Frau Rieder
 
-16.10.2026: Die Bewerbung für ein Praktikum steht im Vordergrund. Herr Raza hatte ein Online-Interview. Auf die 13 Bewerbungen hat er bisher Absagen bekommen. Er wird sich selbstständig Stellen im Internet suchen. Bei Fragen meldet er sich. Die Portfolio-Seite ist wieder überarbeitet.
+* 27.11.2026: Herr Raza hat etwa 23 Bewerbungen verschickt. Er hat eine gute Übersicht in einer Excel-Datei erstellt. Im Moment sind seit einem Monat nur 4 Bewerbungen offen. Ich rate, telefonisch nachzufragen. Er benötigt weitere Firmenadressen, ich biete Hilfe an. Ich rate, es auch mit Blindbewerbungen zu versuchen. Und vorher telefonisch Kontakt aufzunehmen. Er wird mir seine Unterlagen zwecks Feedback zustellen. Ich rate, im Bekannten- und Freundeskreis kundzutun, dass er ein Praktikum sucht. Und nach Ideen zu fragen, wie er noch vorgehen könnte.
+
+* 16.10.2026: Die Bewerbung für ein Praktikum steht im Vordergrund. Herr Raza hatte ein Online-Interview. Auf die 13 Bewerbungen hat er bisher Absagen bekommen. Er wird sich selbstständig Stellen im Internet suchen. Bei Fragen meldet er sich. Die Portfolio-Seite ist wieder überarbeitet.
 
 * 04.09.2026:
   * Gemeinsam mit Herrn You besprechen wir den Stand des Projektes Heimatschutz. Wir schauen an, welche Baugesuche man beim Starten der App in der Liste findet und wann die Liste aktualisiert werden soll (nächtlicher Batchprozess oder bei Start?). In der App nutzen wir die Filterkriterien und diskutieren die Stati und die möglichen Benutzereingaben wir "ignorieren" oder "Einsprache prüfen". Ausserdem besprechen wir das Vorgehen bei der Präsentation am 16.10.
