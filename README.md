@@ -6,6 +6,8 @@
 - [ ] OBA for M 321
 - [ ] see if Frau vettori's suggestions is feasible
 
+Today I worked primarly on Modul 321 and wrote the OBA. I also questioned the seasibility of the Ebau integration in the Heimatschutzprojekt. it is technically feasible but requires permission from ther canton for an API. Otherwise it would have to be over a chromium browser on the linux server which would require a login every 3-4 hours through AGOV in order to web scrape
+
 ### 27.11.2026  
 - [ ] Find Praktikumstellen
 - [ ] work on Modul 321
