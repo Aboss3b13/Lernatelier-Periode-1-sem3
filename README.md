@@ -1,5 +1,10 @@
 # Lernatelier-Periode-1-sem3 
 
+### 27.11.2026  
+- [ ] Find Praktikumstellen
+- [ ] work on Modul 321
+- [ ] OBA for M 321
+- [ ] see if Frau vettori's suggestions is feasible
 
 ### 27.11.2026  
 - [ ] Find Praktikumstellen
