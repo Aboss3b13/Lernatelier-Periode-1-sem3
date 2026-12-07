@@ -1,5 +1,11 @@
 # Lernatelier-Gespräche mit Frau Rieder
 
+* 04.12.2026: Gemeinsam mit Herrn You besprechen wir die Mail von Frau Vettori. Einerseits geht es darum, die vereinbarte Webapplikation produktiv einzuführen und das Geld dafür zu fordern, andererseits zu klären, ob die beiden bereit sind, die zusätzlichen Funktionen zu realsieren. Dabei müssen sie diese zuerst verstehen, den Aufwand schätzen und sich überlegen, zu welchem Betrag sie diese realisieren möchten und bis wann. Sie werden mir den Entwurf einer Mail zukommen lassen, in der steht:
+  * Dass eines der neuen Features noch eingebaut wird in Kulanz.
+  * Das Hosting gemeinsam mit ihr erfolgen muss, da eine Mail-Adresse, Passwort, Mobilnummer und Kreditkarte benötigt werden. Vorschlag: 11.12. um 13 Uhr.
+  * Die Rechnung
+  * Das weitere Vorgehen: Abklärung für den neuen Aufwand und Offerte für Erweiterungen
+
 * 27.11.2026: Herr Raza hat etwa 23 Bewerbungen verschickt. Er hat eine gute Übersicht in einer Excel-Datei erstellt. Im Moment sind seit einem Monat nur 4 Bewerbungen offen. Ich rate, telefonisch nachzufragen. Er benötigt weitere Firmenadressen, ich biete Hilfe an. Ich rate, es auch mit Blindbewerbungen zu versuchen. Und vorher telefonisch Kontakt aufzunehmen. Er wird mir seine Unterlagen zwecks Feedback zustellen. Ich rate, im Bekannten- und Freundeskreis kundzutun, dass er ein Praktikum sucht. Und nach Ideen zu fragen, wie er noch vorgehen könnte.
 
 * 16.10.2026: Die Bewerbung für ein Praktikum steht im Vordergrund. Herr Raza hatte ein Online-Interview. Auf die 13 Bewerbungen hat er bisher Absagen bekommen. Er wird sich selbstständig Stellen im Internet suchen. Bei Fragen meldet er sich. Die Portfolio-Seite ist wieder überarbeitet.
