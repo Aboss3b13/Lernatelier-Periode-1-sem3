@@ -1,6 +1,13 @@
 # Lernatelier-Periode-1-sem3 
 
 ### 04.12.2026  
+- [ ] Buy the VPS for Frau Vettori and set it up
+- [ ] Set up the Heimatschutzprojekt
+- [ ] See if Ebau is something she would want?
+- [ ] Find Praktiukumstellen
+
+
+### 04.12.2026  
 - [ ] Find Praktikumstellen
 - [ ] work on Modul 321
 - [ ] OBA for M 321
