@@ -6,6 +6,8 @@
 - [ ] See if Ebau is something she would want?
 - [ ] Find Praktiukumstellen
 
+Today we had a meething with Frau Vettori.
+
 
 ### 04.12.2026  
 - [ ] Find Praktikumstellen
