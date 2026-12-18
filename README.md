@@ -1,5 +1,12 @@
 # Lernatelier-Periode-1-sem3 
 
+### 18.12.2026  
+- [ ] Discuss how to inplement the EBau features with Yucan
+- [ ] Implement the features.
+- [ ] work on LB 321
+- [ ] Find Praktikumstellen
+
+
 ### 11.12.2026  
 - [ ] Buy the VPS for Frau Vettori and set it up
 - [ ] Set up the Heimatschutzprojekt
