@@ -6,6 +6,8 @@
 - [ ] work on LB 321
 - [ ] Find Praktikumstellen
 
+today I worked on the eBau implementation. I also started the lb for m321
+
 
 ### 11.12.2026  
 - [ ] Buy the VPS for Frau Vettori and set it up
